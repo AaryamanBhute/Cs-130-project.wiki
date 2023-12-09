@@ -16,4 +16,7 @@ To access Django database:
   server on (https://localhost:8000/)
   https://localhost:8000/admin -> admin login -> username: gameguru, email: mgduran@ucla.edu, password: djangogame
 
-To run the chatbot, ??
+To run the ChatBot, navigate to the ChatBot directory, and run the following commands:
+
+  dotnet build
+  dotnet run
