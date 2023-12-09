@@ -1,0 +1,1 @@
+Once all 3 parts are up and running, the user can open the application to the home page. The first step is registering an account, by clicking the “Sign up” button in the top right.
