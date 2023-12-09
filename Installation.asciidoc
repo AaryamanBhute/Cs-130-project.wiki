@@ -1,6 +1,9 @@
 The first step to using our application is the installation and setup of the frontend, backend, and chatbot. After cloning the git repo into a folder, navigate to the root folder.
 
-Once inside, navigate to the frontend/gamegurureact folder in a terminal, and type in npm start to setup the frontend.
+Once inside, setup the frontend using the following commands (make sure you're in the frontend/gameguru react folder): 
+  
+  cd frontend/gamegurureact
+  npm start
 
 For the backend, navigate to the backend folder in a terminal, and run the following commands:
 
