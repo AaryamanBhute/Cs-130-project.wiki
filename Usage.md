@@ -22,4 +22,8 @@ In Mastermind, the user is greeted with a display of all 6 color options, as wel
 
 Additionally, all 3 games of course have the chatbot in the bottom right corner. To communicate with it, click the arrow to open the message window, and ask it a question. It will reply with a helpful answer to give you advice.
 
+a
+
+Finally, after playing, the user can view the stats they’ve accumulated for completed games. By clicking the “View Player Stats” button in the top left of the home page, users are taken to the statistics page. Users can then click on a button to view their own current stats, or enter a specific username in the search bar to view a different users’ stats.
+
 ![Screenshot 2023-12-07 at 17-36-31 React App](https://github.com/AaryamanBhute/Cs-130-project/assets/57335156/c4804654-076f-4e00-b70c-282e47aff8ab)
