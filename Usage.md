@@ -1,8 +1,8 @@
-Once all 3 parts are up and running, the user can open the application to the home page. The first step is registering an account, by clicking the “Sign up” button in the top right.
+Once all 3 parts are up and running, the user can open the application to the home page. The first step is registering an account, by clicking the “Signup” button in the top right.
 
 ![Screenshot 2023-12-07 at 17-20-38 React App](https://github.com/AaryamanBhute/Cs-130-project/assets/57335156/a96ff9eb-170f-43be-b43d-8bce2a050b1d)
 
-Once registered, the user will be automatically logged in, and can log out if desired, with the "Sign out" button in the top right. Then, they can click the "Log in" button in the top right and enter their credentials. Once logged in, the home page will reveal a link to each of the 3 game options. The user can click on one to begin playing the game of their choosing.
+Once registered, the user will be automatically logged in, and can log out if desired, with the "Sign Out" button in the top right. Then, they can click the "Login" button in the top right and enter their credentials. Once logged in, the home page will reveal a link to each of the 3 game options. The user can click on one to begin playing the game of their choosing.
 
 ![Screenshot 2023-12-07 at 17-22-40 React App](https://github.com/AaryamanBhute/Cs-130-project/assets/57335156/ce9abfe4-a191-47e9-b669-dfb51972b8f5)
 
