@@ -1,5 +1,5 @@
 Welcome to the GameGuru User Manual!
 
-[[Installation Guide]]
+[[Installation_Guide]]
 
 <usage guide>
