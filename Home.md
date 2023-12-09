@@ -1,5 +1,5 @@
 Welcome to the GameGuru User Manual!
 
-[Link Text](Installation_Guide)
+For installation, click [here](Installation_Guide)
 
-<usage guide>
+To learn how to use the app, click [here](Usage_Guide)
