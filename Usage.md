@@ -1,6 +1,6 @@
 Once all 3 parts are up and running, the user can open the application to the home page. The first step is registering an account, by clicking the “Sign up” button in the top right.
 
-![Screenshot 2023-12-07 at 17-20-38 React App](https://github.com/AaryamanBhute/Cs-130-project/assets/57335156/a96ff9eb-170f-43be-b43d-8bce2a050b1d)
+![Screenshot 2023-12-07 at 17-20-38 React App](https://github.com/AaryamanBhute/Cs-130-project/assets/57335156/a96ff9eb-170f-43be-b43d-8bce2a050b1d){:width="300px"}
 
 ![Screenshot 2023-12-07 at 17-22-40 React App](https://github.com/AaryamanBhute/Cs-130-project/assets/57335156/ce9abfe4-a191-47e9-b669-dfb51972b8f5)
 
